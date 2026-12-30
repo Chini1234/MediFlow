@@ -2,6 +2,10 @@
 
 **Emergency Department Intelligence** | Python · Pandas · PostgreSQL · SQL · Streamlit · Plotly
 
+## Live Demo
+
+The live MediFlow app is available here: https://mediflow-8uq4hc8yw5htvqr9oyw5jd.streamlit.app/
+
 Live demo: Deployment pending; link will be added after verification.
 
 ---
