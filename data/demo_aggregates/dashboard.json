@@ -1,0 +1,358 @@
+{
+  "metadata": {
+    "dataset": "MIMIC-IV-ED demo subset supplied with this project",
+    "encounters": 222,
+    "unique_patients": 64,
+    "diagnosis_rows": 545,
+    "diagnosis_coverage_percent": 99.55,
+    "vital_coverage_percent": 92.79,
+    "triage_coverage_percent": 100,
+    "date_note": "Source timestamps are shifted/de-identified; calendar dates are not suitable for real-world trend interpretation.",
+    "privacy_note": "Only aggregate counts and summary statistics are included in the public dashboard bundle."
+  },
+  "kpis": {
+    "total_encounters": 222,
+    "admitted_encounters": 150,
+    "admission_percent": 67.57,
+    "average_los_hours": 8.1,
+    "median_los_hours": 5.84,
+    "long_stays_8h_plus": 63,
+    "long_stays_24h_plus": 6
+  },
+  "hourly_arrivals": [
+    {
+      "arrival_hour": 0,
+      "encounters": 2
+    },
+    {
+      "arrival_hour": 1,
+      "encounters": 3
+    },
+    {
+      "arrival_hour": 2,
+      "encounters": 3
+    },
+    {
+      "arrival_hour": 3,
+      "encounters": 2
+    },
+    {
+      "arrival_hour": 4,
+      "encounters": 4
+    },
+    {
+      "arrival_hour": 5,
+      "encounters": 5
+    },
+    {
+      "arrival_hour": 6,
+      "encounters": 5
+    },
+    {
+      "arrival_hour": 7,
+      "encounters": 2
+    },
+    {
+      "arrival_hour": 8,
+      "encounters": 5
+    },
+    {
+      "arrival_hour": 9,
+      "encounters": 7
+    },
+    {
+      "arrival_hour": 10,
+      "encounters": 6
+    },
+    {
+      "arrival_hour": 11,
+      "encounters": 15
+    },
+    {
+      "arrival_hour": 12,
+      "encounters": 15
+    },
+    {
+      "arrival_hour": 13,
+      "encounters": 10
+    },
+    {
+      "arrival_hour": 14,
+      "encounters": 15
+    },
+    {
+      "arrival_hour": 15,
+      "encounters": 13
+    },
+    {
+      "arrival_hour": 16,
+      "encounters": 18
+    },
+    {
+      "arrival_hour": 17,
+      "encounters": 14
+    },
+    {
+      "arrival_hour": 18,
+      "encounters": 20
+    },
+    {
+      "arrival_hour": 19,
+      "encounters": 14
+    },
+    {
+      "arrival_hour": 20,
+      "encounters": 15
+    },
+    {
+      "arrival_hour": 21,
+      "encounters": 15
+    },
+    {
+      "arrival_hour": 22,
+      "encounters": 8
+    },
+    {
+      "arrival_hour": 23,
+      "encounters": 6
+    }
+  ],
+  "dispositions": [
+    {
+      "disposition": "ADMITTED",
+      "encounters": 150
+    },
+    {
+      "disposition": "HOME",
+      "encounters": 60
+    },
+    {
+      "disposition": "TRANSFER",
+      "encounters": 5
+    },
+    {
+      "disposition": "LEFT WITHOUT BEING SEEN",
+      "encounters": 2
+    },
+    {
+      "disposition": "LEFT AGAINST MEDICAL ADVICE",
+      "encounters": 2
+    },
+    {
+      "disposition": "OTHER",
+      "encounters": 2
+    },
+    {
+      "disposition": "ELOPED",
+      "encounters": 1
+    }
+  ],
+  "acuity": [
+    {
+      "acuity": 1,
+      "encounters": 18,
+      "average_los_hours": 4.305679012345679,
+      "median_los_hours": 4.364861111111111,
+      "admitted": 17
+    },
+    {
+      "acuity": 2,
+      "encounters": 97,
+      "average_los_hours": 8.50954467353952,
+      "median_los_hours": 5.966666666666667,
+      "admitted": 75
+    },
+    {
+      "acuity": 3,
+      "encounters": 90,
+      "average_los_hours": 9.066768518518519,
+      "median_los_hours": 6.669722222222222,
+      "admitted": 47
+    },
+    {
+      "acuity": 4,
+      "encounters": 2,
+      "average_los_hours": 8.341666666666667,
+      "median_los_hours": 8.341666666666667,
+      "admitted": 0
+    },
+    {
+      "acuity": null,
+      "encounters": 15,
+      "average_los_hours": 4.11775925925926,
+      "median_los_hours": 3.3427777777777776,
+      "admitted": 11
+    }
+  ],
+  "los_bands": [
+    {
+      "los_band": "Under 4h",
+      "encounters": 52
+    },
+    {
+      "los_band": "4–8h",
+      "encounters": 107
+    },
+    {
+      "los_band": "8–12h",
+      "encounters": 32
+    },
+    {
+      "los_band": "12–24h",
+      "encounters": 25
+    },
+    {
+      "los_band": "24h+",
+      "encounters": 6
+    }
+  ],
+  "missingness": [
+    {
+      "field": "Temperature",
+      "missing_encounters": 21,
+      "missing_percent": 9.46
+    },
+    {
+      "field": "Heart rate",
+      "missing_encounters": 16,
+      "missing_percent": 7.21
+    },
+    {
+      "field": "Respiratory rate",
+      "missing_encounters": 17,
+      "missing_percent": 7.66
+    },
+    {
+      "field": "Oxygen saturation",
+      "missing_encounters": 18,
+      "missing_percent": 8.11
+    },
+    {
+      "field": "Systolic BP",
+      "missing_encounters": 16,
+      "missing_percent": 7.21
+    },
+    {
+      "field": "Diastolic BP",
+      "missing_encounters": 16,
+      "missing_percent": 7.21
+    },
+    {
+      "field": "Pain",
+      "missing_encounters": 36,
+      "missing_percent": 16.22
+    }
+  ],
+  "top_diagnoses": [
+    {
+      "icd_code": "4019",
+      "icd_version": 9,
+      "icd_title": "HYPERTENSION NOS",
+      "encounters": 21,
+      "percent_of_encounters": 9.46
+    },
+    {
+      "icd_code": "Z794",
+      "icd_version": 10,
+      "icd_title": "Long term (current) use of insulin",
+      "encounters": 19,
+      "percent_of_encounters": 8.56
+    },
+    {
+      "icd_code": "I10",
+      "icd_version": 10,
+      "icd_title": "Essential (primary) hypertension",
+      "encounters": 13,
+      "percent_of_encounters": 5.86
+    },
+    {
+      "icd_code": "25000",
+      "icd_version": 9,
+      "icd_title": "DIABETES UNCOMPL ADULT",
+      "encounters": 12,
+      "percent_of_encounters": 5.41
+    },
+    {
+      "icd_code": "E119",
+      "icd_version": 10,
+      "icd_title": "Type 2 diabetes mellitus without complications",
+      "encounters": 9,
+      "percent_of_encounters": 4.05
+    },
+    {
+      "icd_code": "R079",
+      "icd_version": 10,
+      "icd_title": "Chest pain, unspecified",
+      "encounters": 8,
+      "percent_of_encounters": 3.6
+    },
+    {
+      "icd_code": "N179",
+      "icd_version": 10,
+      "icd_title": "Acute kidney failure, unspecified",
+      "encounters": 7,
+      "percent_of_encounters": 3.15
+    },
+    {
+      "icd_code": "2720",
+      "icd_version": 9,
+      "icd_title": "HYPERCHOLESTEROLEMIA",
+      "encounters": 7,
+      "percent_of_encounters": 3.15
+    },
+    {
+      "icd_code": "R0600",
+      "icd_version": 10,
+      "icd_title": "Dyspnea, unspecified",
+      "encounters": 6,
+      "percent_of_encounters": 2.7
+    },
+    {
+      "icd_code": "N390",
+      "icd_version": 10,
+      "icd_title": "Urinary tract infection, site not specified",
+      "encounters": 6,
+      "percent_of_encounters": 2.7
+    }
+  ],
+  "screening": [
+    {
+      "screen_status": "MISSING DATA",
+      "encounters": 17,
+      "percent": 7.66
+    },
+    {
+      "screen_status": "NO FLAG",
+      "encounters": 130,
+      "percent": 58.56
+    },
+    {
+      "screen_status": "REVIEW",
+      "encounters": 75,
+      "percent": 33.78
+    }
+  ],
+  "screening_by_outcome": [
+    {
+      "screen_status": "MISSING DATA",
+      "encounters": 17,
+      "admitted": 11,
+      "avg_los_hours": 3.406781045751634,
+      "admission_percent": 64.71
+    },
+    {
+      "screen_status": "NO FLAG",
+      "encounters": 130,
+      "admitted": 77,
+      "avg_los_hours": 9.40072435897436,
+      "admission_percent": 59.23
+    },
+    {
+      "screen_status": "REVIEW",
+      "encounters": 75,
+      "admitted": 62,
+      "avg_los_hours": 6.898366666666666,
+      "admission_percent": 82.67
+    }
+  ]
+}
